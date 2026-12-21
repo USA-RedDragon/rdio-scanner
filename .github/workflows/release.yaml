@@ -15,7 +15,8 @@ jobs:
     permissions:
       contents: write
       packages: write
-    uses: USA-RedDragon/reusable-actions/.github/workflows/goreleaser.yaml@v1.3.1
+      security-events: write
+    uses: USA-RedDragon/reusable-actions/.github/workflows/goreleaser.yaml@fef388433a53bf1b66ba5f578496e5acd431bac5 # v2.0.42
     with:
       setup-node: true
     secrets:
